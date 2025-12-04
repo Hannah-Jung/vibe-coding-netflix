@@ -19,7 +19,7 @@ const NotFound = () => {
         </p>
         <button className="not-found-button" onClick={handleGoHome}>
           <FontAwesomeIcon icon={faHome} />
-          <span>Go to Home</span>
+          <span>Home</span>
         </button>
       </div>
     </div>
